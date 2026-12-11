@@ -1,8 +1,10 @@
-# Daniel Romero
+# Daniel Venancio Romero
 
 **Estudiante de Economía en la Universidad Nacional Federico Villarreal (UNFV)**, enfocado en **finanzas, banca y análisis de datos**. Trabajo con datos públicos del Perú para estudiar el riesgo crediticio, la rentabilidad bancaria y las tasas de interés. Desarrollo **dashboards interactivos en HTML** e incorporo **IA y automatización** a mis flujos de trabajo.
 
-[Portafolio](https://bot-tesla369.github.io/) · [Dashboard interactivo de morosidad](https://bot-tesla369.github.io/#dashboard-morosidad)
+**Busco prácticas preprofesionales en banca, finanzas, riesgo o análisis de datos.** Egreso en diciembre de 2027.
+
+[Portafolio](https://bot-tesla369.github.io/) · [Dashboard interactivo de morosidad](https://bot-tesla369.github.io/#dashboard-morosidad) · [LinkedIn](https://www.linkedin.com/in/daniel-venancio-romero-95b366378/)
 
 ## Competencias técnicas
 
