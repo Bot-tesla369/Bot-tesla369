@@ -1,54 +1,97 @@
-# Daniel Venancio Romero
+<a href="https://bot-tesla369.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Daniel Venancio Romero. Web scraping, data analysis and automation. Economics student in Lima, Peru.">
+  </picture>
+</a>
 
-**Estudiante de Economía en la Universidad Nacional Federico Villarreal (UNFV)**, enfocado en **finanzas, banca y análisis de datos**. Trabajo con datos públicos del Perú para estudiar el riesgo crediticio, la rentabilidad bancaria y las tasas de interés. Desarrollo **dashboards interactivos en HTML** e incorporo **IA y automatización** a mis flujos de trabajo.
+I collect public data from the web, analyse it with **SQL, Python and R**, and automate the work with **n8n workflows and AI agents**. Open to freelance projects and internships.
 
-**Busco prácticas preprofesionales en banca, finanzas, riesgo o análisis de datos.** Egreso en diciembre de 2027.
+**[Portfolio](https://bot-tesla369.github.io/)** · **[CV in PDF](https://bot-tesla369.github.io/assets/Daniel-Venancio-Romero-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/daniel-venancio-romero-95b366378/)** · **[nikola396@proton.me](mailto:nikola396@proton.me)**
 
-[Portafolio](https://bot-tesla369.github.io/) · [Dashboard interactivo de morosidad](https://bot-tesla369.github.io/#dashboard-morosidad) · [LinkedIn](https://www.linkedin.com/in/daniel-venancio-romero-95b366378/)
+## Education
 
-## Competencias técnicas
+**Universidad Nacional Federico Villarreal (UNFV)**, Lima, Peru<br>
+Economics, undergraduate student. Expected December 2027.
 
-| Área | Qué hago |
-| --- | --- |
-| **Consultas SQL** | Filtro, uno, agrupo y agrego datos en SQLite para construir indicadores y comparar bancos y períodos. |
-| **Python** | Limpio y valido datos con pandas y NumPy, visualizo resultados con Matplotlib y analizo series temporales con statsmodels en notebooks de Jupyter. |
-| **R** | Transformo datos con dplyr y tidyr, creo gráficos con ggplot2 y analizo series temporales en RStudio. |
-| **Excel y Power BI** | Resumo y comparo indicadores con tablas dinámicas de Excel y preparo dashboards en Power BI. |
-| **Dashboards interactivos en HTML** | Desarrollo visualizaciones con HTML, CSS y JavaScript, filtros por período y tablas de datos. |
-| **IA y automatización** | Integro asistentes, APIs y skills de IA para programar, documentar y automatizar tareas repetitivas. |
+## Business projects
 
-## Proyectos de análisis financiero
+Select an image to open the live dashboard.
 
-Tres estudios de la banca peruana con datos mensuales de BCRPData, consultas SQL y notebooks reproducibles en Python.
-
-### [Morosidad de la banca peruana](https://github.com/Bot-tesla369/morosidad-banca-peruana)
-
-La morosidad neta pasó de un máximo de **4,57 %** en mayo de 2024 a **2,76 %** en septiembre de 2026. La descomposición muestra que los cambios se concentraron dentro de los bancos. [Notebook](https://github.com/Bot-tesla369/morosidad-banca-peruana/blob/main/notebooks/01_morosidad_bancaria.ipynb)
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/morosidad.png">
-  <img src="assets/morosidad.gif" alt="Morosidad neta bancaria en el Perú. Máximo de 4,57 % en mayo de 2024 y cierre de 2,76 % en septiembre de 2026. Fuente BCRPData." width="960" height="338">
-</picture>
-
-### [Rentabilidad de los bancos peruanos](https://github.com/Bot-tesla369/rentabilidad-bancos-peruanos)
-
-El sistema ganó **S/ 12 376 millones de enero a septiembre de 2026**, un **77 %** más que en el mismo período de 2019, en soles corrientes. El estudio compara el aporte de cada banco y examina la asociación entre eficiencia y utilidad por tamaño. [Notebook](https://github.com/Bot-tesla369/rentabilidad-bancos-peruanos/blob/main/notebooks/01_rentabilidad_bancaria.ipynb)
-
-### [Tasas hipotecarias en soles](https://github.com/Bot-tesla369/tasas-colocaciones-hipotecarias-peru)
-
-En la muestra desde 2010, un cambio de un punto porcentual en la tasa de referencia del BCRP se asoció con un cambio estimado de **0,61 puntos porcentuales** en la tasa hipotecaria a los **24 meses**. El resultado depende del período analizado. [Notebook](https://github.com/Bot-tesla369/tasas-colocaciones-hipotecarias-peru/blob/main/notebooks/01_tasas_hipotecarias.ipynb)
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://bot-tesla369.github.io/miami-business-map/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bot-tesla369/miami-business-map/main/docs/preview-dark.webp"><img src="https://raw.githubusercontent.com/Bot-tesla369/miami-business-map/main/docs/preview-light.webp" alt="Map dashboard of Miami-Dade businesses"></picture></a>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Bot-tesla369/miami-business-map">Miami business map</a></h3>
+      <p>Where each type of business is, and which have no website.</p>
+      <p><b>39.7%</b> of 71,006 businesses have no website in the source data. In beauty salons and spas it is <b>51.7%</b>.</p>
+      <p><i>Web scraping, SQL, Python</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://bot-tesla369.github.io/new-business-alert/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bot-tesla369/new-business-alert/main/docs/preview-dark.webp"><img src="https://raw.githubusercontent.com/Bot-tesla369/new-business-alert/main/docs/preview-light.webp" alt="Dashboard of new business licences by week"></picture></a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/Bot-tesla369/new-business-alert">New business alert</a></h3>
+      <p>A weekly check that finds new licences, removes duplicates and writes an AI summary.</p>
+      <p><b>2,234</b> new businesses from 6 July to 21 December 2026, about <b>88</b> in a typical week.</p>
+      <p><i>Python, SQLite, n8n, AI agent</i></p>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://bot-tesla369.github.io/store-sales-analysis/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bot-tesla369/store-sales-analysis/main/docs/preview-dark.webp"><img src="https://raw.githubusercontent.com/Bot-tesla369/store-sales-analysis/main/docs/preview-light.webp" alt="Dashboard of weekly store sales with a forecast"></picture></a>
+    </td>
+    <td>
+      <h3><a href="https://github.com/Bot-tesla369/store-sales-analysis">Store sales analysis</a></h3>
+      <p>Best customers, top products and a 12 week forecast from about 1 million sales rows.</p>
+      <p>Among customers with an ID, the top 20% bring <b>76.7%</b> of sales. The forecast missed by <b>12.3%</b> on average in the test.</p>
+      <p><i>R, k-means, ARIMA</i></p>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Ver gráficos de rentabilidad y tasas</summary>
+<summary><b>Peruvian banking studies</b> (3 projects, in Spanish)</summary>
+<br>
 
-![Utilidad bancaria de enero a septiembre de cada año](https://raw.githubusercontent.com/Bot-tesla369/rentabilidad-bancos-peruanos/main/reports/figures/01_utilidad_sistema.png)
+- **[Loan delinquency](https://github.com/Bot-tesla369/morosidad-banca-peruana):** net delinquency reached 4.57% in May 2024 and fell to 2.76% in September 2026.
+- **[Bank profits](https://github.com/Bot-tesla369/rentabilidad-bancos-peruanos):** S/ 12,376 million from January to September 2026, 77% more than in the same months of 2019 (not adjusted for inflation).
+- **[Mortgage rates](https://github.com/Bot-tesla369/tasas-colocaciones-hipotecarias-peru):** a change of 1 point in the central bank rate was linked to an estimated change of 0.61 points in mortgage rates after 24 months.
 
-![Cambio acumulado estimado de la tasa hipotecaria e intervalo de confianza](https://raw.githubusercontent.com/Bot-tesla369/tasas-colocaciones-hipotecarias-peru/main/reports/figures/04_respuesta.png)
+Data: Central Reserve Bank of Peru. Tools: SQL and Python.
 
 </details>
 
-## Proyectos de desarrollo
+<details>
+<summary><b>Software projects</b> (private code)</summary>
+<br>
 
-- [VectorIA](https://github.com/Bot-tesla369/VectorIA) · Aplicación de escritorio para coordinar agentes de IA de distintos proveedores.
-- [Plugins for IA](https://github.com/Bot-tesla369/Plugins-for-IA) · Skills para convertir tareas repetidas en flujos de trabajo reutilizables.
-- [Mosaic](https://github.com/Bot-tesla369/Mosaic-Backend) y [BentoVault](https://github.com/Bot-tesla369/BentoVault) · Herramientas para organizar bóvedas y personalizar Obsidian.
+- **VectorIA:** Linux desktop app that coordinates AI agents from different providers.
+- **State View:** desktop dashboard for CSV files that exports offline HTML reports.
+- **Plugins for IA:** skills that turn repeated tasks into reusable agent workflows.
+
+</details>
+
+## Skills
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
+  <img src="assets/tools-light.svg" width="100%" alt="Python, R, SQLite, pandas, NumPy, Jupyter, DuckDB, n8n, Claude, HTML, JavaScript, Git, Linux and Bash">
+</picture>
+
+| Area | Tools |
+| --- | --- |
+| **Languages for data** | SQL, Python, R |
+| **Web scraping** | requests, Beautiful Soup, lxml, Playwright, public APIs |
+| **Data analysis** | pandas, NumPy, Matplotlib, statsmodels, DuckDB, SQLite, dplyr, tidyr, ggplot2, Jupyter |
+| **Machine learning** | Basic: k-means groups, regression, time series forecasts |
+| **Automation** | n8n workflows, AI agents, Linux, Bash, Git |
+| **Reports** | HTML, CSS and JavaScript dashboards, Excel, Power BI |
+
+## Languages
+
+Spanish (main language), English (basic)
