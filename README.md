@@ -7,14 +7,26 @@
 
 I collect public data from the web, analyse it with **SQL, Python and R**, and automate the work with **n8n workflows and AI agents**. Open to freelance projects and internships.
 
-**[Portfolio](https://bot-tesla369.github.io/)** · **[CV in PDF](https://bot-tesla369.github.io/assets/Daniel-Venancio-Romero-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/daniel-venancio-romero-95b366378/)** · **[nikola396@proton.me](mailto:nikola396@proton.me)**
+**[Services and prices](https://bot-tesla369.github.io/services/)** · **[Servicios en español](https://bot-tesla369.github.io/servicios/)** · **[Portfolio](https://bot-tesla369.github.io/)** · **[CV in PDF](https://bot-tesla369.github.io/assets/Daniel-Venancio-Romero-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/daniel-venancio-romero-95b366378/)** · **[nikola396@proton.me](mailto:nikola396@proton.me)**
 
 ## Education
 
 **Universidad Nacional Federico Villarreal (UNFV)**, Lima, Peru<br>
 Economics, undergraduate student. Expected December 2027.
 
+## Services
+
+| What you get | From | Delivery |
+| --- | --- | --- |
+| **Custom business list:** up to 200 businesses of 1 type in 1 city, in Excel | US$25 | 3 working days |
+| **Sales dashboard:** 1 page with up to 4 charts, from 1 Excel or CSV file | US$45 | 4 working days |
+| **Automatic report:** 1 weekly report from 1 data source | US$49 | 5 working days |
+
+[See what each service includes](https://bot-tesla369.github.io/services/). I work in Spanish and write basic English.
+
 ## Business projects
+
+My own projects with public data, not client work.
 
 Select an image to open the live dashboard.
 
@@ -36,7 +48,7 @@ Select an image to open the live dashboard.
     </td>
     <td>
       <h3><a href="https://github.com/Bot-tesla369/new-business-alert">New business alert</a></h3>
-      <p>A weekly check that finds new licences, removes duplicates and writes an AI summary.</p>
+      <p>Finds new licences, removes duplicates and writes an AI summary. Ready to run every week.</p>
       <p><b>2,234</b> new businesses from 6 July to 21 December 2026, about <b>88</b> in a typical week.</p>
       <p><i>Python, SQLite, n8n, AI agent</i></p>
     </td>
